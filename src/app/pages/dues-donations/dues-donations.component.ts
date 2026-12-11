@@ -74,16 +74,7 @@ import { RouterModule } from '@angular/router';
           <div class="bg-white border border-gray-200 rounded-lg shadow-md p-6 text-center">
             <h3 class="font-cinzel text-xl text-primary-blue font-bold mb-2">Annual Dues</h3>
             <p class="text-gray-600 mb-2 text-sm">With Voluntary LYPMGS Donation</p>
-            <div class="text-2xl font-bold text-primary-gold mb-4">$202.30 USD</div>
-            
-            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="inline-block">
-              <input type="hidden" name="cmd" value="_s-xclick" />
-              <input type="hidden" name="hosted_button_id" value="3R4THXTSLMN6A" />
-              <input type="hidden" name="currency_code" value="USD" />
-              <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_paynowCC_LG.gif" 
-                     name="submit" title="PayPal - The safer, easier way to pay online!" alt="Pay Now" 
-                     class="mx-auto" />
-            </form>
+            <p class="text-gray-700 mt-4 text-sm italic">2027 dues link coming soon</p>
           </div>
 
           <!-- Annual Meal Plan -->
